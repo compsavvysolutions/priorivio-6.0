@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- lower-left bracket (Midnight Navy) -->
+    <path android:fillColor="#08132F" android:pathData="M30,50 h8 v21 h16 v8 h-24 z" />
+    <!-- reward square (Gold) -->
+    <path android:fillColor="#F59E0B" android:pathData="M60,71 h8 v8 h-8 z" />
+    <!-- upper-right bracket (White) -->
+    <path android:fillColor="#FFFFFF" android:pathData="M54,29 h25 v25 h-8 v-17 h-17 z" />
+    <!-- rising checkmark (White) -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="7"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:fillColor="#00000000" android:pathData="M39,55 L48,64 L66,44" />
+</vector>
